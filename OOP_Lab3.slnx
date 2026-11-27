@@ -2,4 +2,5 @@
   <Project Path="Lab3_Task1/Lab3_Task1.csproj" />
   <Project Path="Lab3_Task2/Lab3_Task2.csproj" Id="23647466-4324-4063-9229-f6047279ee9f" />
   <Project Path="Lab3_Task3/Lab3_Task3.csproj" Id="682c9d0e-05b3-4dd6-b00c-922cf4971b64" />
+  <Project Path="Lab3_Task4/Lab3_Task4.csproj" Id="1f987b6b-8bf4-4611-9a2e-70bf910cc9f1" />
 </Solution>
